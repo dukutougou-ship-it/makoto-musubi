@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>海外戦跡慰霊の旅 | まことむすび</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Yuji+Boku&family=Yuji+Syuku&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --indigo:#1b2a4a; --indigo2:#24365e; --gold:#a8873c; --paper:#faf8f3;
+    --ink:#2b2b2b; --muted:#6b6b6b; --line:#ddd6c7;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;color:var(--ink);background:var(--paper);line-height:1.9}
+  .sans{font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
+  header{background:var(--indigo);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
+  header .brand{font-size:18px;letter-spacing:.2em}
+  header .brand small{display:block;font-size:11px;letter-spacing:.3em;color:#cbbd93}
+  header nav a{color:#e8e4d8;text-decoration:none;margin-left:18px;font-size:13px}
+  .hero{position:relative;text-align:center;color:#fff}
+  .hero img.bg{width:100%;height:62vh;object-fit:cover;display:block;filter:brightness(.75)}
+  .hero .hero-text{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}
+  .hero h1{font-size:clamp(26px,5vw,44px);letter-spacing:.12em;font-weight:600;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+  .hero p{margin-top:14px;font-size:clamp(14px,2.4vw,18px);letter-spacing:.08em;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+  .hero .rule{width:64px;border-top:2px solid var(--gold);margin:20px auto 0}
+  .hero .verse-img{position:absolute;top:50%;right:3%;transform:translateY(-50%);height:88%;width:auto;z-index:2;box-shadow:0 6px 30px rgba(0,0,0,.5);border-radius:2px}
+  @media(max-width:640px){
+    header{flex-wrap:wrap}
+    header nav{margin-top:8px}
+    header nav a{margin-left:0;margin-right:14px}
+    .hero img.bg{height:82vh}
+    .hero .hero-text{justify-content:flex-start;padding-top:8vh}
+    .hero .verse-img{top:auto;bottom:3%;right:3%;transform:none;height:34%}
+  }
+  section{max-width:880px;margin:0 auto;padding:56px 20px}
+  h2{font-size:24px;letter-spacing:.15em;color:var(--indigo);border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:26px}
+  h2 .en{font-size:11px;color:var(--gold);letter-spacing:.35em;display:block;margin-bottom:4px}
+  .lead{font-size:17px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--indigo2);padding:22px}
+  .card h3{font-size:18px;color:var(--indigo);margin-bottom:8px;letter-spacing:.06em}
+  .card p{font-size:14px;color:#444}
+  .tag{display:inline-block;font-size:11px;padding:2px 10px;border-radius:20px;margin-bottom:10px;letter-spacing:.1em}
+  .tag.go{background:#e6efe3;color:#3c6034}
+  .tag.wait{background:#f3e9d4;color:#7a5c14}
+  .tag.thai{background:#e3ebf5;color:#33506e}
+  .profile{background:var(--indigo);color:#eee;padding:40px 28px}
+  .profile h2{color:#fff;border-bottom-color:#3a4a6e}
+  .profile ul{list-style:none}
+  .profile li{padding:6px 0 6px 20px;position:relative;font-size:15px}
+  .profile li::before{content:"―";position:absolute;left:0;color:var(--gold)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;text-align:center}
+  .step{background:#fff;border:1px solid var(--line);padding:20px 12px}
+  .step .num{font-size:22px;color:var(--gold);letter-spacing:.2em}
+  .step p{font-size:13px;color:#444;margin-top:6px}
+  .cta{text-align:center;background:#fff;border:1px solid var(--line);padding:40px 20px}
+  .cta .big{font-size:20px;letter-spacing:.1em;color:var(--indigo);margin-bottom:10px}
+  footer{background:var(--indigo);color:#b9c0cf;text-align:center;padding:26px 16px;font-size:12px;letter-spacing:.1em}
+  .note{font-size:12px;color:var(--muted);margin-top:14px}
+  .poem{text-align:center;padding:64px 20px;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .poem p{font-family:"Yuji Syuku","Yuji Boku","Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(23px,4.4vw,34px);letter-spacing:.16em;line-height:2.2;color:var(--indigo)}
+  .poem .gap{margin-top:26px}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .gallery figure{background:#fff;border:1px solid var(--line);padding:8px}
+  .gallery img{width:100%;height:210px;object-fit:cover;display:block}
+  .gallery figcaption{font-size:12px;color:#555;padding:8px 4px 2px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">まことむすび<small>MAKOTO MUSUBI</small></div>
+  <nav class="sans">
+    <a href="#about">はじめに</a>
+    <a href="#destinations">行き先</a>
+    <a href="#guide">案内人</a>
+    <a href="#contact">お問い合わせ</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <img class="bg" src="grave.jpg" alt="埋葬地での慰霊">
+  <img class="verse-img" src="senyu.jpg" alt="戦友呼べば ただひたすらに すまぬと一言">
+  <div class="hero-text">
+    <h1>海外戦跡慰霊の旅</h1>
+    <p>還らなかった人々に、会いに行く。<br>現地を歩き続けた者が、ご案内します。</p>
+    <div class="rule"></div>
+  </div>
+</div>
+
+<section id="about">
+  <h2><span class="en">INTRODUCTION</span>はじめに</h2>
+  <p class="lead">先の大戦で海外の地に倒れた戦歿者は、今なお多くが故郷に還れずにいます。慰霊に訪れたいと願うご遺族の「息子世代」も高齢となり、現地へ足を運べる時間は、残り少なくなってきました。</p>
+  <p style="margin-top:14px">私たちは、インパール、コヒマ、ビルマ各地の戦跡を十数年にわたり歩き、慰霊と御遺骨の調査・収容に携わってきました。その経験と現地の人脈をもとに、僻地の戦跡への慰霊の旅をご案内します。</p>
+</section>
+
+<section id="destinations">
+  <h2><span class="en">DESTINATIONS</span>行き先</h2>
+  <div class="cards">
+    <div class="card">
+      <span class="tag go">ご案内できます</span>
+      <h3>インパール・コヒマ（インド）</h3>
+      <p>ロトパチン（レッドヒル）の慰霊塔、コヒマの戦跡と共同墓地、モレへの道。インパール平和資料館にもご案内します。2009年以来、慰霊巡拝を重ねてきた地です。</p>
+    </div>
+    <div class="card">
+      <span class="tag thai">ご案内できます</span>
+      <h3>タイ国内の戦跡</h3>
+      <p>カンチャナブリ（泰緬鉄道）、メーソート、ソンクラー〜サダオ（マレー作戦の上陸・進撃路）。日帰り〜2泊の行程が組めます。</p>
+    </div>
+    <div class="card">
+      <span class="tag wait">情勢を見て判断します</span>
+      <h3>ミャンマー（ビルマ）</h3>
+      <p>ミッチーナー、タムー、カチン州、チンドウィン川流域。ゆかりの地は多いものの、現在の情勢では渡航できない地域があります。催行の可否は、現地の状況を確認のうえ正直にお伝えします。</p>
+    </div>
+  </div>
+  <p class="note">※ 慰霊の旅は観光ではありません。各行程は、慰霊祭への参列、慰霊碑への献花・神饌の奉納など、ご希望に合わせて組み立てます。</p>
+</section>
+
+<section id="record">
+  <h2><span class="en">FIELDWORK</span>現地での調査・聞き取り</h2>
+  <p style="margin-bottom:20px">御遺骨の手がかりは、現地に暮らす人々の記憶の中にあります。戦時中を知る世代は少なくなりましたが、今も村々を訪ね、当時の写真を見ていただきながら聞き取りを続けています。</p>
+  <div class="gallery">
+    <figure><img src="tamu3.jpg" alt="古い写真集を手に語る長老"><figcaption>古い写真集を手に、当時を語る長老（ミャンマー・タムー地区）</figcaption></figure>
+    <figure><img src="tamu1.jpg" alt="高齢の女性への聞き取り"><figcaption>戦時中を知る高齢の女性への聞き取り</figcaption></figure>
+    <figure><img src="tamu4.jpg" alt="写真を示しながらの聞き取り"><figcaption>当時の写真を示しながらの聞き取り</figcaption></figure>
+    <figure><img src="tamu5.jpg" alt="身振りを交えて語る長老"><figcaption>身振りを交えて戦時の記憶を語る長老</figcaption></figure>
+    <figure><img src="tamu2.jpg" alt="村人への聞き取り"><figcaption>村の人々への聞き取り</figcaption></figure>
+    <figure><img src="field1.jpg" alt="ジャングルの小道を行く現地調査"><figcaption>戦跡の現地調査（ミャンマー）</figcaption></figure>
+    <figure><img src="remains-check.jpg" alt="収容した御遺骨の確認作業"><figcaption>収容した御遺骨の確認作業</figcaption></figure>
+    <figure><img src="river.jpg" alt="川を渡っての現地調査"><figcaption>川を渡っての現地調査（ミャンマー）</figcaption></figure>
+  </div>
+</section>
+
+<section id="places">
+  <h2><span class="en">PLACES</span>戦跡と慰霊の地</h2>
+  <div class="gallery">
+    <figure><img src="lotpaching-gate.jpg" alt="ロトパチンの慰霊碑の門標"><figcaption>ロトパチン（レッドヒル）の慰霊碑「インパール作戦々没勇士之碑」</figcaption></figure>
+    <figure><img src="lotpaching-inscription.jpg" alt="慰霊碑の碑文"><figcaption>慰霊碑の碑文「天下泰平 國土安穏…」</figcaption></figure>
+    <figure><img src="inscription2.jpg" alt="赤丘の碑文"><figcaption>碑文「赤丘に我が明日のため骨埋む 日本男児に今日ぞ捧げん」</figcaption></figure>
+    <figure><img src="redhill-road.jpg" alt="レッドヒルへの道"><figcaption>レッドヒルへ続く道（マニプール）</figcaption></figure>
+    <figure><img src="moreh-gate.jpg" alt="インド・ミャンマー国境のモレ"><figcaption>インド・ミャンマー国境の街モレ（タムーの対岸）</figcaption></figure>
+    <figure><img src="kohima.jpg" alt="コヒマでの聞き取り"><figcaption>コヒマ（ナガランド）での聞き取り</figcaption></figure>
+    <figure><img src="mandalay-tower.jpg" alt="マンダレーの慰霊塔"><figcaption>慰霊塔「緬甸方面彼我戦没諸精霊」（マンダレー）</figcaption></figure>
+    <figure><img src="chinkon.jpg" alt="鎮魂の碑"><figcaption>「鎮魂」の碑 — 戦友会が建立（ミャンマー）</figcaption></figure>
+    <figure><img src="kuninoko-altar.jpg" alt="慰霊祭の祭壇"><figcaption>慰霊祭の祭壇</figcaption></figure>
+    <figure><img src="kohima-museum.jpg" alt="コヒマの博物館の慰霊巡拝団の旗"><figcaption>コヒマの博物館に展示される慰霊巡拝団の旗</figcaption></figure>
+    <figure><img src="div37.jpg" alt="第三十七師団慰霊碑"><figcaption>第三十七師団慰霊碑（タイ）</figcaption></figure>
+    <figure><img src="bridge.jpg" alt="インド国境の鉄橋"><figcaption>今も使われる戦時下の鉄橋（インド国境の橋）</figcaption></figure>
+    <figure><img src="buddha.jpg" alt="ミャンマー・カチン州の寺院の涅槃像"><figcaption>現地の寺院（ミャンマー・カチン州）</figcaption></figure>
+    <figure><img src="shokon.jpg" alt="招魂之碑（ミッチーナー）"><figcaption>招魂之碑（ミッチーナー、カチン州）</figcaption></figure>
+    <figure><img src="irrawaddy.jpg" alt="イラワジ川（カチン州）"><figcaption>イラワジ川の流れ（カチン州）</figcaption></figure>
+  </div>
+</section>
+
+<section id="guide" style="max-width:none;padding-left:0;padding-right:0">
+  <div class="profile" style="max-width:880px;margin:0 auto">
+    <h2><span class="en">GUIDE</span>案内人について</h2>
+    <ul>
+      <li>2000年代初頭より、インパール・コヒマ・ビルマ各地への慰霊巡拝と、戦歿者の御遺骨の調査・収容活動に従事</li>
+      <li>一般社団法人<a href="https://makotomusubi.com/" style="color:var(--indigo);text-underline-offset:3px">まことむすび</a> 海外担当（海外の慰霊・遺骨収集）</li>
+      <li>インパール平和資料館の関係者をはじめ、現地の有力者・研究者との長年の交流</li>
+      <li>タイ在住。現地の移動・宿泊・通訳の手配まで一貫して対応します</li>
+    </ul>
+  </div>
+</section>
+
+<section id="style">
+  <h2><span class="en">FORMATS</span>ご案内の形</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>団体の慰霊巡拝</h3>
+      <p>慰霊団体・顕彰団体の巡拝旅行に、現地案内人として同行します。慰霊祭の調整、現地関係者との連絡もお任せください。</p>
+    </div>
+    <div class="card">
+      <h3>ご遺族・個人の旅</h3>
+      <p>「父が、祖父が眠る地へ」——ご家族だけのオーダーメイドの行程を組みます。体力に配慮した、無理のない日程でご案内します。</p>
+    </div>
+    <div class="card">
+      <h3>調査・研究の同行</h3>
+      <p>戦跡の調査、記録・映像制作のための現地同行。聞き取り先の紹介や、調査地へのアクセスも支援します。</p>
+    </div>
+  </div>
+</section>
+
+<section id="flow">
+  <h2><span class="en">FLOW</span>ご相談の流れ</h2>
+  <div class="steps">
+    <div class="step"><div class="num">壱</div><p>お問い合わせ<br>行きたい地、ゆかりの部隊・場所をお聞かせください</p></div>
+    <div class="step"><div class="num">弐</div><p>行程づくり<br>現地の情勢と体力に合わせ、無理のない行程をご提案します</p></div>
+    <div class="step"><div class="num">参</div><p>現地でのご案内<br>移動・宿泊・通訳を含め、同行してご案内します</p></div>
+    <div class="step"><div class="num">肆</div><p>ご報告<br>慰霊の記録（写真・報告）をお渡しします</p></div>
+  </div>
+</section>
+
+<section id="notes">
+  <h2><span class="en">NOTES</span>ご参加にあたって</h2>
+  <div class="card" style="border-top-color:var(--gold)">
+    <ul style="list-style:none;font-size:14px;color:#444">
+      <li style="padding:7px 0;border-bottom:1px dotted var(--line)">・この旅は観光ツアーではありません。戦跡への慰霊巡拝を専門にご案内します。<strong>市内観光（シティツアー）、買い物、食事を目的としたツアーは一切行いません</strong>ので、くれぐれもご注意ください。</li>
+      <li style="padding:7px 0;border-bottom:1px dotted var(--line)">・渡航先の情勢や天候により、行程の変更、または催行を中止する場合があります。安全を最優先に判断し、その際は速やかにご連絡します。</li>
+      <li style="padding:7px 0;border-bottom:1px dotted var(--line)">・<strong>戦跡は、自分の足で「歩く」旅です。</strong>舗装されていない道や山道を、かなりの距離歩く行程があります。車窓から眺める旅ではありませんので、その点をご理解のうえご参加ください。ご高齢の方、体力に不安のある方は事前にご相談ください（かかりつけ医へのご相談もおすすめします）。</li>
+      <li style="padding:7px 0;border-bottom:1px dotted var(--line)">・食事は、現地の家庭で出されるものが中心です。場所によっては<strong>食堂すらない</strong>僻地に入ります。店も食材も選択肢はなく、日本食や特別な対応はできません。<strong>アレルギーのある方、どうしても口に合わないものがある方は、事前にお知らせください。</strong>可能な範囲で備えますが、それでも合わない場合があることはご承知おきください。調査や移動の都合で、<strong>昼食を抜くこともあります。</strong>どうしても心配な方は、カップ麺を2〜3個ご持参いただくと安心です。</li>
+      <li style="padding:7px 0;border-bottom:1px dotted var(--line)">・海外旅行保険へのご加入を必須とさせていただきます。</li>
+      <li style="padding:7px 0;border-bottom:1px dotted var(--line)">・パスポート・ビザの取得は各自でお願いします（取得方法はご案内します）。</li>
+      <li style="padding:7px 0;border-bottom:1px dotted var(--line)">・現地の人々の暮らし、宗教、風習への敬意をお願いします。聞き取りや写真撮影は、相手の了解を得て行います。</li>
+      <li style="padding:7px 0;border-bottom:1px dotted var(--line)">・御遺骨に関する調査・収容は、関係法令と現地当局・関係者の許可のもとでのみ行います。</li>
+      <li style="padding:7px 0">・御遺骨の日本への送還手続きは地域によって異なります。厚生労働省はDNA鑑定前の送還を試行していますが、ミャンマー・インドは当面その対象外で、従来の手続きとなります（タイ国内は対象に含まれます）。</li>
+    </ul>
+  </div>
+</section>
+
+<div class="poem">
+  <p>くりかえし　くりかえし　我は征かなん<br>ビルマ国　全ての戦友を　迎えすむ迄</p>
+</div>
+
+<section id="contact">
+  <div class="cta">
+    <p class="big">まず、ご相談ください。</p>
+    <p style="font-size:14px;color:#555">「行けるかどうか分からない」という段階でも構いません。<br>現地の今の状況を含め、正直にお答えします。</p>
+    <p class="note" style="margin-top:20px">お問い合わせ先：（準備中）</p>
+  </div>
+</section>
+
+<footer>
+  まことむすび　海外戦跡慰霊の旅<br>
+  © 一般社団法人まことむすび
+</footer>
+
+</body>
+</html>
